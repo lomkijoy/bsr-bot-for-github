@@ -1,7 +1,6 @@
 .venv/
 __pycache__/
 .env
-cache.json
 audio_messages.json
 covers/
 favorites.json
